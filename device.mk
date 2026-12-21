@@ -76,18 +76,18 @@ PRODUCT_PACKAGES += \
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 
-# VNDK
-PRODUCT_TARGET_VNDK_VERSION := 33
-PRODUCT_SHIPPING_API_LEVEL := 32
-
 # A/B
 PRODUCT_PACKAGES += \
     android.hardware.security.secureclock-V1-ndk \
     android.hardware.security.sharedsecret-V1-ndk
 
-PRODUCT_PACKAGES += \
-    android.hardware.gatekeeper-V1-ndk
 
+PRODUCT_PACKAGES += \
+    android.hardware.security.keymint-V3-ndk
+
+
+PRODUCT_PACKAGES += \
+    android.system.keystore2
 
 
 PRODUCT_PACKAGES += \
