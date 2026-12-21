@@ -89,13 +89,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper-V1-ndk
 
 
-PRODUCT_PACKAGES += \
-    android.hardware.security.keymint-V3-ndk
-
-
-PRODUCT_PACKAGES += \
-    android.system.keystore2
-
 
 PRODUCT_PACKAGES += \
     libkeymint \
