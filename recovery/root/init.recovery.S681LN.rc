@@ -86,6 +86,7 @@ service vendor.health-default /system/bin/android.hardware.health-service.exampl
 
 
 on property:crypto.ready=1
+    install_keyring
     start keymint-2-0
     start storage-proxies
     start ta-supplier-wait
