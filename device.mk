@@ -81,14 +81,26 @@ PRODUCT_TARGET_VNDK_VERSION := 33
 PRODUCT_SHIPPING_API_LEVEL := 32
 
 # A/B
+PRODUCT_PACKAGES += \
+    android.hardware.security.secureclock-V1-ndk \
+    android.hardware.security.sharedsecret-V1-ndk
+
+PRODUCT_PACKAGES += \
+    android.hardware.gatekeeper-V1-ndk
 
 
-# Additional Libraries
-TARGET_RECOVERY_DEVICE_MODULES += \
+PRODUCT_PACKAGES += \
+    android.hardware.security.keymint-V3-ndk
+
+
+PRODUCT_PACKAGES += \
+    android.system.keystore2
+
+
+PRODUCT_PACKAGES += \
+    libkeymint \
+    libtrusty \
     libgatekeeper
-
-RECOVERY_LIBRARY_SOURCE_FILES += \
-    $(TARGET_OUT_SHARED_LIBRARIES)/libgatekeeper_aidl.so
     
 PRODUCT_PACKAGES += \
     android.hardware.fastboot@1.0-impl-mock \
